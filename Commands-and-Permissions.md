@@ -1,4 +1,3 @@
-# Commands & Permissions
 ### Bypass Permission
 Bypass all region restrictions - _regionaccess.bypass_
 
