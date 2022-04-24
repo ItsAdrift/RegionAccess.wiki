@@ -18,7 +18,7 @@ Creates an access region for the WorldGuard region [region] - _regionaccess.edit
 ### /regionaccess edit [region] denyMessage [Message…] 
 Set's a custom entry-denial message - _regionaccess.edit.denymessage_
 
-/regionaccess edit [region] memberBypass [true/false]
+### /regionaccess edit [region] memberBypass [true/false]
 Toggle if members of a region should bypass it's entry permission - _regionaccess.edit.memberbypass_
 
 ### /regionaccess remove [region]
